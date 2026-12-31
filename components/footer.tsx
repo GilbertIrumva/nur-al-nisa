@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Link as LinkIcon, Mail, MapPin, Phone } from "lucide-react";
 import { connection } from "next/server";
 import { Suspense } from "react";
@@ -16,7 +17,7 @@ export function Footer() {
       <div className="container-shell footer-grid">
         <div>
           <Link href="/" className="footer-brand" aria-label="Nur Al Nisa home">
-            <span>N</span>
+            <Image src="/nur%20logo.jpg" alt="" width={60} height={60} />
             <div><strong>NUR AL NISA</strong><small>LIGHT OF THE WOMEN</small></div>
           </Link>
           <p>Empowering women and girls through knowledge, practical skills, leadership and community support.</p>
@@ -52,7 +53,7 @@ export function Footer() {
         .footer { background: var(--forest); color: rgba(255,255,255,.78); padding-top: 72px; }
         .footer-grid { display: grid; grid-template-columns: 1.55fr .75fr 1fr 1.25fr; gap: 48px; padding-bottom: 64px; }
         .footer-brand { display: flex; align-items: center; gap: 10px; color: white; margin-bottom: 22px; }
-        .footer-brand > span { width: 44px; height: 44px; border: 1px solid var(--blush); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-display); font-size: 29px; }
+        .footer-brand :global(img) { width: 60px; height: 60px; object-fit: contain; }
         .footer-brand div { display: grid; } .footer-brand strong { font-family: var(--font-display); font-size: 16px; } .footer-brand small { color: var(--blush); font-size: 8px; letter-spacing: .14em; margin-top: 4px; }
         .footer p { max-width: 310px; line-height: 1.8; font-size: 13px; }
         .footer h2 { color: white; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; margin: 8px 0 20px; }

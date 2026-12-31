@@ -15,7 +15,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <Image src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&fit=crop&w=1800&q=88" alt="Woman representing confidence and community leadership" fill priority sizes="100vw" className="hero-photo" />
+        <Image src="/home%20img.jpg" alt="Women and girls gathering outdoors in Kakuma" fill priority quality={90} sizes="100vw" className="hero-photo" />
         <div className="hero-shade" />
         <div className="container-shell hero-content">
           <p className="hero-eyebrow">NUR AL NISA · KAKUMA, KENYA</p>
@@ -62,7 +62,7 @@ export default function Home() {
       <section className="impact-preview section-space">
         <div className="container-shell impact-grid">
           <div className="impact-image">
-            <Image src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?auto=format&fit=crop&w=1200&q=85" alt="Women sharing a supportive community moment" fill sizes="(max-width: 900px) 100vw, 50vw" />
+            <Image src="/disc.jpg" alt="Women taking part in a small-group learning activity" fill quality={90} sizes="(max-width: 900px) 100vw, 50vw" />
           </div>
           <div className="impact-content">
             <p className="eyebrow">Our Impact</p>
@@ -94,7 +94,7 @@ export default function Home() {
 
       <style>{`
         .hero { height: 720px; min-height: 650px; position: relative; overflow: hidden; color: white; }
-        .hero :global(.hero-photo) { object-fit: cover; object-position: center 32%; }
+        .hero .hero-photo { object-fit: cover; object-position: center 38%; image-rendering: auto; }
         .hero-shade { position:absolute; inset:0; background: linear-gradient(90deg,rgba(32,48,24,.92) 0%,rgba(32,48,24,.56) 48%,rgba(32,48,24,.12) 75%); }
         .hero-content { position: relative; z-index: 2; height:100%; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; }
         .hero-eyebrow { font-size:11px; font-weight:800; letter-spacing:.18em; margin:0 0 22px; }
@@ -115,12 +115,12 @@ export default function Home() {
         .program-card:hover { background:var(--forest); color:white; } .program-card:hover h3,.program-card:hover p,.program-card:hover .program-number { color:white; }
         .program-number { color:var(--taupe); font-size:11px; font-weight:800; } .program-card h3 { color:var(--forest); font-family:var(--font-display); font-size:28px; line-height:1.05; margin:64px 0 14px; } .program-card p { color:var(--brown); font-size:13px; line-height:1.7; } .program-arrow { position:absolute; right:24px; top:24px; }
         .impact-preview { background:var(--forest); color:white; } .impact-grid { display:grid; grid-template-columns:1fr 1fr; gap:76px; align-items:center; }
-        .impact-image { height:520px; position:relative; } .impact-image :global(img) { object-fit:cover; } .impact-content h2 { color:white; font-size:clamp(52px,6vw,76px); margin:16px 0 36px; }
+        .impact-image { height:520px; position:relative; background:var(--cream); } .impact-image img { object-fit:contain; object-position:center; } .impact-content h2 { color:white; font-size:clamp(52px,6vw,76px); margin:16px 0 36px; }
         .impact-preview .eyebrow { color:var(--blush); } .stats { border-top:1px solid rgba(224,200,192,.35); } .stats div { display:grid; grid-template-columns:120px 1fr; align-items:center; border-bottom:1px solid rgba(224,200,192,.35); padding:20px 0; } .stats strong { font-family:var(--font-display); font-size:68px; } .stats span { max-width:280px; font-size:12px; line-height:1.7; } .impact-content .text-link { color:white; border-color:var(--blush); margin-top:30px; }
         .philosophy { background:var(--blush); } .philosophy-grid { display:grid; grid-template-columns:.35fr 1fr; gap:30px 60px; } .philosophy blockquote { margin:0; font-size:clamp(48px,6vw,78px); } .values { grid-column:2; display:flex; flex-wrap:wrap; gap:8px; } .values span { border:1px solid rgba(88,72,64,.35); border-radius:99px; padding:9px 14px; font-size:11px; font-weight:800; }
         .partner { background:white; } .partner-grid { height:220px; display:grid; grid-template-columns:1fr 1fr; align-items:center; } .partner-grid div { border-left:1px solid var(--blush); height:120px; display:flex; align-items:center; gap:40px; padding-left:60px; } .partner-grid div span { color:var(--taupe); font-size:11px; } .partner-grid strong { color:var(--forest); font-family:var(--font-display); font-size:34px; line-height:.9; letter-spacing:.04em; }
         @media(max-width:900px){ .hero{height:660px}.program-grid{grid-template-columns:repeat(2,1fr)}.impact-grid{grid-template-columns:1fr}.impact-image{height:420px}.philosophy-grid{grid-template-columns:1fr}.values{grid-column:1}.partner-grid{grid-template-columns:1fr}.partner-grid div{border-left:0;padding-left:0}.intro-grid{gap:40px}}
-        @media(max-width:620px){ .hero{height:680px}.hero h1{font-size:60px}.hero-lead{font-size:15px}.hero-actions{flex-direction:column}.hero-caption{display:none}.intro-grid{grid-template-columns:1fr}.intro h2{font-size:52px}.section-heading{align-items:flex-start;flex-direction:column}.program-grid{grid-template-columns:1fr}.program-card{min-height:250px}.impact-image{height:330px}.stats div{grid-template-columns:90px 1fr}.stats strong{font-size:56px}.partner-grid{height:260px}.partner-grid div{gap:24px}.hero-shade{background:linear-gradient(90deg,rgba(32,48,24,.9),rgba(32,48,24,.45))}}
+        @media(max-width:620px){ .hero{height:680px}.hero .hero-photo{object-fit:contain;object-position:center 58%}.hero h1{font-size:48px}.hero-lead{font-size:15px}.hero-actions{flex-direction:column}.hero-caption{display:none}.intro-grid{grid-template-columns:1fr}.intro h2{font-size:52px}.section-heading{align-items:flex-start;flex-direction:column}.program-grid{grid-template-columns:1fr}.program-card{min-height:250px}.impact-image{height:330px}.stats div{grid-template-columns:90px 1fr}.stats strong{font-size:56px}.partner-grid{height:260px}.partner-grid div{gap:24px}.hero-shade{background:linear-gradient(90deg,rgba(32,48,24,.9),rgba(32,48,24,.45))}}
       `}</style>
     </>
   );

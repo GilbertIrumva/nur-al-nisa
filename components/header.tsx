@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
 
@@ -21,7 +22,7 @@ export function Header() {
     <header className="site-header">
       <div className="container-shell header-inner">
         <Link href="/" className="brand" aria-label="Nur Al Nisa home">
-          <span className="brand-mark">N</span>
+          <Image className="brand-logo" src="/nur%20logo.jpg" alt="" width={52} height={52} />
           <span className="brand-copy">
             <strong>NUR AL NISA</strong>
             <small>LIGHT OF THE WOMEN</small>
@@ -51,7 +52,7 @@ export function Header() {
         .site-header { position: relative; z-index: 50; background: rgba(255,255,255,.96); border-bottom: 1px solid rgba(168,136,120,.22); }
         .header-inner { height: 88px; display: flex; align-items: center; justify-content: space-between; }
         .brand { display: flex; align-items: center; gap: 10px; color: var(--forest); }
-        .brand-mark { width: 44px; height: 44px; border: 1px solid var(--taupe); border-radius: 50%; display: grid; place-items: center; font-family: var(--font-display); font-size: 29px; line-height: 1; }
+        .brand-logo { width: 52px; height: 52px; object-fit: contain; }
         .brand-copy { display: grid; line-height: 1.05; }
         .brand-copy strong { font-family: var(--font-display); font-size: 17px; letter-spacing: .06em; }
         .brand-copy small { color: var(--taupe); font-size: 8px; font-weight: 800; letter-spacing: .16em; margin-top: 5px; }
@@ -68,7 +69,7 @@ export function Header() {
           .nav a { padding: 12px 10px; }
           .nav-cta { margin-top: 8px; text-align: center; }
         }
-        @media (max-width: 720px) { .header-inner { height: 78px; } .brand-mark { width: 40px; height: 40px; } .nav { top: 68px; } }
+        @media (max-width: 720px) { .header-inner { height: 78px; } .brand-logo { width: 46px; height: 46px; } .nav { top: 68px; } }
       `}</style>
     </header>
   );

@@ -9,7 +9,7 @@ export const metadata: Metadata = { title: "News & Updates", description: "Organ
 export default function NewsPage() {
   return (
     <>
-      <PageHero eyebrow="News & Updates" title="Stories from our community." description="Updates, announcements and learning moments from Nur Al Nisa." image="https://images.unsplash.com/photo-1494386346843-e12284507169?auto=format&fit=crop&w=1600&q=85" />
+      <PageHero eyebrow="News & Updates" title="Stories from our community." description="Updates, announcements and learning moments from Nur Al Nisa." image="/team.jpg" imageAlt="Nur Al Nisa community team members gathered together" fit="contain" position="center" />
       <section className="section-space"><div className="container-shell empty-state">
         <Newspaper size={42} strokeWidth={1.4}/>
         <p className="eyebrow">No published updates</p>
@@ -19,7 +19,7 @@ export default function NewsPage() {
       </div></section>
       <Cta />
       <style>{`
-        .empty-state{min-height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid var(--blush);background:var(--cream);padding:60px}.empty-state :global(svg){color:var(--taupe);margin-bottom:22px}.empty-state h2{font-size:64px;max-width:700px;margin:14px 0}.empty-state>p:not(.eyebrow){max-width:560px;line-height:1.8;margin:0 0 28px}@media(max-width:620px){.empty-state{min-height:480px;padding:40px 24px}.empty-state h2{font-size:46px}}
+        .empty-state{min-height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;border:1px solid var(--blush);background:var(--cream);padding:60px}.empty-state svg{color:var(--taupe);margin-bottom:22px}.empty-state h2{font-size:64px;max-width:700px;margin:14px 0}.empty-state>p:not(.eyebrow){max-width:560px;line-height:1.8;margin:0 0 28px}@media(max-width:620px){.empty-state{min-height:480px;padding:40px 24px}.empty-state h2{font-size:46px}}
       `}</style>
     </>
   );

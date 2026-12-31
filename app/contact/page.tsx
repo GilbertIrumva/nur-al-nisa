@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: "Contact Us", description: "Contact N
 export default function ContactPage() {
   return (
     <>
-      <PageHero eyebrow="Contact Us" title="Start a conversation." description="We welcome questions, partnership enquiries and opportunities to connect with our community." image="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=85" />
+      <PageHero eyebrow="Contact Us" title="Start a conversation." description="We welcome questions, partnership enquiries and opportunities to connect with our community." image="/u.jpg" imageAlt="Community members meeting around a table with laptops" fit="contain" position="center" />
       <section className="section-space"><div className="container-shell contact-grid">
         <div className="contact-details">
           <p className="eyebrow">Get in Touch</p>
@@ -25,7 +25,7 @@ export default function ContactPage() {
         <div className="form-panel"><p className="eyebrow">Send a Message</p><ContactForm/></div>
       </div></section>
       <style>{`
-        .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px}.contact-details h2{font-size:64px;margin:16px 0 36px}.detail-list{border-top:1px solid var(--blush)}.detail-list>a,.detail-list>.address{display:flex;gap:16px;border-bottom:1px solid var(--blush);padding:18px 0}.detail-list :global(svg){color:var(--taupe);margin-top:4px}.detail-list div{display:grid}.detail-list span{color:var(--taupe);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.detail-list strong{color:var(--forest);font-size:13px;line-height:1.7;margin-top:4px}.form-panel{background:var(--cream);padding:48px}.form-panel>.eyebrow{margin:0 0 28px}@media(max-width:800px){.contact-grid{grid-template-columns:1fr;gap:50px}.contact-details h2{font-size:52px}.form-panel{padding:32px 24px}}
+        .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px}.contact-details h2{font-size:64px;margin:16px 0 36px}.detail-list{border-top:1px solid var(--blush)}.detail-list>a,.detail-list>.address{display:flex;gap:16px;border-bottom:1px solid var(--blush);padding:18px 0}.detail-list svg{color:var(--taupe);margin-top:4px}.detail-list div{display:grid}.detail-list span{color:var(--taupe);font-size:10px;font-weight:800;text-transform:uppercase;letter-spacing:.08em}.detail-list strong{color:var(--forest);font-size:13px;line-height:1.7;margin-top:4px}.form-panel{background:var(--cream);padding:48px}.form-panel>.eyebrow{margin:0 0 28px}@media(max-width:800px){.contact-grid{grid-template-columns:1fr;gap:50px}.contact-details h2{font-size:52px}.form-panel{padding:32px 24px}}
       `}</style>
     </>
   );

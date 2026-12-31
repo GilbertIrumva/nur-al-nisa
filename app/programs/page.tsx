@@ -10,7 +10,7 @@ export const metadata: Metadata = { title: "Our Programs", description: "Explore
 export default function ProgramsPage() {
   return (
     <>
-      <PageHero eyebrow="Our Programs" title="Learning opens possibility." description="Seven areas of learning and community support help women and girls build practical skills, confidence and meaningful connections." image="https://images.unsplash.com/photo-1544717297-fa95b6ee9643?auto=format&fit=crop&w=1600&q=85" />
+      <PageHero eyebrow="Our Programs" title="Learning opens possibility." description="Seven areas of learning and community support help women and girls build practical skills, confidence and meaningful connections." image="/o.png" imageAlt="Women attending a community learning session" fit="contain" position="center" />
       <section className="program-list section-space"><div className="container-shell">
         {programs.map((program)=>(
           <Link href={`/programs/${program.slug}`} className="program-row" key={program.slug}>

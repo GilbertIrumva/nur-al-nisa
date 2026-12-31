@@ -14,7 +14,7 @@ const leaders = [
 export default function AboutPage() {
   return (
     <>
-      <PageHero eyebrow="About Us" title="Knowledge. Confidence. Purpose." description="Nur Al Nisa means 'The Light of Women.' It reflects our commitment to helping women and girls access knowledge, build confidence and participate meaningfully in their communities." image="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1600&q=85" />
+      <PageHero eyebrow="About Us" title="Knowledge. Confidence. Purpose." description="Nur Al Nisa means 'The Light of Women.' It reflects our commitment to helping women and girls access knowledge, build confidence and participate meaningfully in their communities." image="/d.jpg" imageAlt="Community members and organization colleagues gathered in Kakuma" fit="contain" position="center 35%" />
       <section className="section-space"><div className="container-shell about-grid">
         <div><p className="eyebrow">Who We Are</p><h2 className="display-heading">A community organization rooted in dignity.</h2></div>
         <div className="copy"><p>Nur Al Nisa is a community-based organization established in 2025 in Kakuma, Turkana County, Kenya.</p><p>We work to empower women and girls, particularly in refugee and host communities, through skills development, livelihood activities, health education, leadership, mentorship and supportive community spaces.</p></div>
